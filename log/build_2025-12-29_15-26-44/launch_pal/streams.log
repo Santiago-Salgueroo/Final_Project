@@ -1,0 +1,16 @@
+[3.129s] Invoking command in '/home/ssalguero/tiago_ws/build/launch_pal': PYTHONPATH=/home/ssalguero/tiago_ws/build/launch_pal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/launch_pal/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ssalguero/tiago_ws/build/launch_pal/build --no-deps symlink_data
+[3.997s] running develop
+[4.480s] running egg_info
+[4.480s] writing launch_pal.egg-info/PKG-INFO
+[4.481s] writing dependency_links to launch_pal.egg-info/dependency_links.txt
+[4.482s] writing entry points to launch_pal.egg-info/entry_points.txt
+[4.482s] writing requirements to launch_pal.egg-info/requires.txt
+[4.482s] writing top-level names to launch_pal.egg-info/top_level.txt
+[4.489s] reading manifest file 'launch_pal.egg-info/SOURCES.txt'
+[4.492s] writing manifest file 'launch_pal.egg-info/SOURCES.txt'
+[4.496s] running build_ext
+[4.496s] Creating /home/ssalguero/tiago_ws/install/launch_pal/lib/python3.10/site-packages/launch-pal.egg-link (link to .)
+[4.499s] 
+[4.499s] Installed /home/ssalguero/tiago_ws/build/launch_pal
+[4.499s] running symlink_data
+[4.694s] Invoked command in '/home/ssalguero/tiago_ws/build/launch_pal' returned '0': PYTHONPATH=/home/ssalguero/tiago_ws/build/launch_pal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/launch_pal/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ssalguero/tiago_ws/build/launch_pal/build --no-deps symlink_data

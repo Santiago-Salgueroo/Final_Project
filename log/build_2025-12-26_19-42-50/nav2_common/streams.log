@@ -1,0 +1,62 @@
+[0.098s] Invoking command in '/home/ssalguero/tiago_ws/build/nav2_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake /home/ssalguero/tiago_ws/src/navigation2/nav2_common -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/nav2_common
+[0.419s] -- Found ament_cmake_core: 1.3.12 (/opt/ros/humble/share/ament_cmake_core/cmake)
+[0.420s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.420s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.421s] -- Found ament_cmake_python: 1.3.12 (/opt/ros/humble/share/ament_cmake_python/cmake)
+[0.584s] -- Configuring done
+[0.591s] -- Generating done
+[0.593s] -- Build files have been written to: /home/ssalguero/tiago_ws/build/nav2_common
+[0.708s] Invoked command in '/home/ssalguero/tiago_ws/build/nav2_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake /home/ssalguero/tiago_ws/src/navigation2/nav2_common -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/nav2_common
+[0.708s] Invoking command in '/home/ssalguero/tiago_ws/build/nav2_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/nav2_common -- -j16 -l16
+[1.898s] Built target ament_cmake_python_symlink_nav2_common
+[1.899s] running egg_info
+[1.899s] creating nav2_common.egg-info
+[1.899s] writing nav2_common.egg-info/PKG-INFO
+[1.900s] writing dependency_links to nav2_common.egg-info/dependency_links.txt
+[1.900s] writing top-level names to nav2_common.egg-info/top_level.txt
+[1.900s] writing manifest file 'nav2_common.egg-info/SOURCES.txt'
+[1.900s] reading manifest file 'nav2_common.egg-info/SOURCES.txt'
+[1.901s] writing manifest file 'nav2_common.egg-info/SOURCES.txt'
+[1.901s] Built target ament_cmake_python_build_nav2_common_egg
+[1.915s] Invoked command in '/home/ssalguero/tiago_ws/build/nav2_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/nav2_common -- -j16 -l16
+[1.926s] Invoking command in '/home/ssalguero/tiago_ws/build/nav2_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/nav2_common
+[1.979s] -- Install configuration: ""
+[1.979s] -- Execute custom install script
+[1.979s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/environment/pythonpath.sh
+[1.979s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/environment/pythonpath.dsv
+[1.980s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.20-py3.10.egg-info/PKG-INFO
+[1.980s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.20-py3.10.egg-info/SOURCES.txt
+[1.980s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.20-py3.10.egg-info/dependency_links.txt
+[1.992s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.20-py3.10.egg-info/top_level.txt
+[2.013s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/__init__.py
+[2.020s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/__init__.py
+[2.032s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/has_node_params.py
+[2.044s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/parse_multirobot_pose.py
+[2.058s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/replace_string.py
+[2.068s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/rewritten_yaml.py
+[2.080s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/ament_index/resource_index/package_run_dependencies/nav2_common
+[2.091s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/ament_index/resource_index/parent_prefix_path/nav2_common
+[2.102s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/environment/ament_prefix_path.sh
+[2.113s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/environment/ament_prefix_path.dsv
+[2.126s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/environment/path.sh
+[2.138s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/environment/path.dsv
+[2.152s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/local_setup.bash
+[2.166s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/local_setup.sh
+[2.179s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/local_setup.zsh
+[2.192s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/local_setup.dsv
+[2.204s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/package.dsv
+[2.219s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/ament_index/resource_index/packages/nav2_common
+[2.232s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/cmake/nav2_common-extras.cmake
+[2.244s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/cmake/nav2_commonConfig.cmake
+[2.257s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/cmake/nav2_commonConfig-version.cmake
+[2.273s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/package.xml
+[2.285s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/cmake/nav2_package.cmake
+[2.340s] Listing '/home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common'...
+[2.340s] Compiling '/home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/__init__.py'...
+[2.340s] Listing '/home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch'...
+[2.340s] Compiling '/home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/__init__.py'...
+[2.340s] Compiling '/home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/has_node_params.py'...
+[2.340s] Compiling '/home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/parse_multirobot_pose.py'...
+[2.341s] Compiling '/home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/replace_string.py'...
+[2.341s] Compiling '/home/ssalguero/tiago_ws/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/rewritten_yaml.py'...
+[2.352s] Invoked command in '/home/ssalguero/tiago_ws/build/nav2_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/nav2_common

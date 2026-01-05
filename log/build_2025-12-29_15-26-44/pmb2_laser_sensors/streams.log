@@ -1,0 +1,26 @@
+[0.671s] Invoking command in '/home/ssalguero/tiago_ws/build/pmb2_laser_sensors': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pmb2_laser_sensors -- -j16 -l16
+[1.494s] Invoked command in '/home/ssalguero/tiago_ws/build/pmb2_laser_sensors' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pmb2_laser_sensors -- -j16 -l16
+[1.507s] Invoking command in '/home/ssalguero/tiago_ws/build/pmb2_laser_sensors': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pmb2_laser_sensors
+[2.137s] -- Install configuration: ""
+[2.137s] -- Execute custom install script
+[2.138s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/config/laser_analyzers.yaml
+[2.138s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/launch/laser_hokuyo.launch.py
+[2.138s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/launch/laser_sick-561.launch.py
+[2.138s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/launch/laser_sick-571.launch.py
+[2.139s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/launch/laser_sim.launch.py
+[2.139s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/ament_index/resource_index/package_run_dependencies/pmb2_laser_sensors
+[2.139s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/ament_index/resource_index/parent_prefix_path/pmb2_laser_sensors
+[2.139s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/environment/ament_prefix_path.sh
+[2.139s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/environment/ament_prefix_path.dsv
+[2.140s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/environment/path.sh
+[2.140s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/environment/path.dsv
+[2.140s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/local_setup.bash
+[2.141s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/local_setup.sh
+[2.141s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/local_setup.zsh
+[2.141s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/local_setup.dsv
+[2.141s] -- Symlinking: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/package.dsv
+[2.141s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/ament_index/resource_index/packages/pmb2_laser_sensors
+[2.142s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/cmake/pmb2_laser_sensorsConfig.cmake
+[2.142s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/cmake/pmb2_laser_sensorsConfig-version.cmake
+[2.143s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pmb2_laser_sensors/share/pmb2_laser_sensors/package.xml
+[2.190s] Invoked command in '/home/ssalguero/tiago_ws/build/pmb2_laser_sensors' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pmb2_laser_sensors

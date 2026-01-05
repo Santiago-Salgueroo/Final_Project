@@ -1,0 +1,24 @@
+[1.270s] Invoking command in '/home/ssalguero/tiago_ws/build/tiago_simple_nav': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_simple_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ssalguero/tiago_ws/build/tiago_simple_nav/build --no-deps symlink_data
+[1.829s] running develop
+[1.829s] running egg_info
+[1.829s] creating tiago_simple_nav.egg-info
+[1.830s] writing tiago_simple_nav.egg-info/PKG-INFO
+[1.830s] writing dependency_links to tiago_simple_nav.egg-info/dependency_links.txt
+[1.830s] writing entry points to tiago_simple_nav.egg-info/entry_points.txt
+[1.830s] writing requirements to tiago_simple_nav.egg-info/requires.txt
+[1.830s] writing top-level names to tiago_simple_nav.egg-info/top_level.txt
+[1.831s] writing manifest file 'tiago_simple_nav.egg-info/SOURCES.txt'
+[1.832s] reading manifest file 'tiago_simple_nav.egg-info/SOURCES.txt'
+[1.832s] writing manifest file 'tiago_simple_nav.egg-info/SOURCES.txt'
+[1.832s] running build_ext
+[1.832s] Creating /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages/tiago-simple-nav.egg-link (link to .)
+[1.833s] Installing simple_goal_controller script to /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/tiago_simple_nav
+[1.833s] 
+[1.833s] Installed /home/ssalguero/tiago_ws/build/tiago_simple_nav
+[1.833s] running symlink_data
+[1.833s] creating /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/ament_index
+[1.833s] creating /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/ament_index/resource_index
+[1.833s] creating /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/ament_index/resource_index/packages
+[1.833s] symbolically linking /home/ssalguero/tiago_ws/build/tiago_simple_nav/resource/tiago_simple_nav -> /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/ament_index/resource_index/packages
+[1.833s] symbolically linking /home/ssalguero/tiago_ws/build/tiago_simple_nav/package.xml -> /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/tiago_simple_nav
+[1.884s] Invoked command in '/home/ssalguero/tiago_ws/build/tiago_simple_nav' returned '0': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_simple_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ssalguero/tiago_ws/build/tiago_simple_nav/build --no-deps symlink_data

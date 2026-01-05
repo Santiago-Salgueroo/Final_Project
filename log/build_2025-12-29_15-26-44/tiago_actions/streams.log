@@ -1,0 +1,20 @@
+[2.928s] Invoking command in '/home/ssalguero/tiago_ws/build/tiago_actions': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ssalguero/tiago_ws/build/tiago_actions/build --no-deps symlink_data --force
+[3.745s] running develop
+[4.217s] running egg_info
+[4.217s] writing tiago_actions.egg-info/PKG-INFO
+[4.218s] writing dependency_links to tiago_actions.egg-info/dependency_links.txt
+[4.219s] writing entry points to tiago_actions.egg-info/entry_points.txt
+[4.219s] writing requirements to tiago_actions.egg-info/requires.txt
+[4.221s] writing top-level names to tiago_actions.egg-info/top_level.txt
+[4.223s] reading manifest file 'tiago_actions.egg-info/SOURCES.txt'
+[4.226s] writing manifest file 'tiago_actions.egg-info/SOURCES.txt'
+[4.227s] running build_ext
+[4.228s] Creating /home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages/tiago-actions.egg-link (link to .)
+[4.230s] Installing motion_client_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+[4.231s] Installing moveit_action_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+[4.232s] 
+[4.233s] Installed /home/ssalguero/tiago_ws/build/tiago_actions
+[4.234s] running symlink_data
+[4.234s] symbolically linking /home/ssalguero/tiago_ws/build/tiago_actions/resource/tiago_actions -> /home/ssalguero/tiago_ws/install/tiago_actions/share/ament_index/resource_index/packages
+[4.234s] symbolically linking /home/ssalguero/tiago_ws/build/tiago_actions/package.xml -> /home/ssalguero/tiago_ws/install/tiago_actions/share/tiago_actions
+[4.347s] Invoked command in '/home/ssalguero/tiago_ws/build/tiago_actions' returned '0': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ssalguero/tiago_ws/build/tiago_actions/build --no-deps symlink_data --force

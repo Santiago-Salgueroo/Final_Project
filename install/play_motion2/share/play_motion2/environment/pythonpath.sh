@@ -1,0 +1,1 @@
+/home/ssalguero/tiago_ws/build/play_motion2/ament_cmake_environment_hooks/pythonpath.sh

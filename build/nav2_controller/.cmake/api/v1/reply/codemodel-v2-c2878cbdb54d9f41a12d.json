@@ -1,0 +1,246 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-8c548c60126c58e1509d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						5,
+						7,
+						8,
+						9,
+						10,
+						11,
+						13
+					]
+				},
+				{
+					"build" : "plugins/test",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-plugins.test-Release-9e960d74352cb6e6fce4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "plugins/test",
+					"targetIndexes" : 
+					[
+						2,
+						6
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-Release-a2408fe1a73b92c5e636.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/humble/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						3,
+						4
+					]
+				},
+				{
+					"build" : "test",
+					"jsonFile" : "directory-test-Release-451c0598f41488bb20b9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "test",
+					"targetIndexes" : 
+					[
+						12
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						3
+					],
+					"name" : "nav2_controller",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "controller_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-controller_server-Release-31b1800dab469de5b904.json",
+					"name" : "controller_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "controller_server_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-controller_server_core-Release-fe38a8367e84f4396ab6.json",
+					"name" : "controller_server_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gctest::@4b5aa5e7a3fc53ea8ede",
+					"jsonFile" : "target-gctest-Release-c21dc69d71425d4bb3f9.json",
+					"name" : "gctest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-Release-5edc61382e2e32947789.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-Release-d06094451a0ad7d41acf.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2_controller_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2_controller_uninstall-Release-e989b155aa5f3ab0b917.json",
+					"name" : "nav2_controller_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "pctest::@4b5aa5e7a3fc53ea8ede",
+					"jsonFile" : "target-pctest-Release-1a7bd728db3470b1c9b1.json",
+					"name" : "pctest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pose_progress_checker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pose_progress_checker-Release-a39efe554da0e9a7cbfc.json",
+					"name" : "pose_progress_checker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "position_goal_checker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-position_goal_checker-Release-662000a534dcff73741f.json",
+					"name" : "position_goal_checker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_goal_checker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_goal_checker-Release-fb5e678bf0bf4174a69e.json",
+					"name" : "simple_goal_checker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_progress_checker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_progress_checker-Release-b1a480ea34433ba1a1f0.json",
+					"name" : "simple_progress_checker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "stopped_goal_checker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-stopped_goal_checker-Release-4a12c9b5b58f282b309b.json",
+					"name" : "stopped_goal_checker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "test_dynamic_parameters::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_dynamic_parameters-Release-e03c3ef8da87b5c23d87.json",
+					"name" : "test_dynamic_parameters",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-5af01fecd15c55d4db79.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ssalguero/tiago_ws/build/nav2_controller",
+		"source" : "/home/ssalguero/tiago_ws/src/navigation2/nav2_controller"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

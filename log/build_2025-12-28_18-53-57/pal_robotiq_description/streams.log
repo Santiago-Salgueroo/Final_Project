@@ -1,0 +1,55 @@
+[0.295s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_robotiq_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_robotiq_description -- -j16 -l16
+[0.645s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_robotiq_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_robotiq_description -- -j16 -l16
+[0.649s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_robotiq_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_robotiq_description
+[0.701s] -- Install configuration: ""
+[0.701s] -- Execute custom install script
+[0.701s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_140_inner_finger.stl
+[0.702s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_140_inner_knuckle.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_140_outer_finger.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_140_outer_knuckle.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_85_base_link.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_85_inner_finger.dae
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_85_inner_knuckle.dae
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_85_outer_finger.dae
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_85_outer_knuckle.dae
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_base_link.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/collision/robotiq_coupling.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/pal_robotiq_coupling.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_140_inner_finger.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_140_inner_knuckle.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_140_outer_finger.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_140_outer_knuckle.stl
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_85_inner_finger.dae
+[0.703s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_85_inner_knuckle.dae
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_85_outer_finger.dae
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_85_outer_knuckle.dae
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_85_pad.dae
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_base_link.stl
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/meshes/visual/robotiq_coupling.stl
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/robots/pal_robotiq_2f_140_gripper.urdf.xacro
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/robots/pal_robotiq_2f_85_gripper.urdf.xacro
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/robots/pal_robotiq_epick_gripper.urdf.xacro
+[0.704s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/urdf/grasping_frames.xacro
+[0.705s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/urdf/robotiq.ros2_control.xacro
+[0.705s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/urdf/robotiq.transmission.xacro
+[0.706s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/urdf/robotiq_140_gripper.urdf.xacro
+[0.706s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/urdf/robotiq_85_gripper.urdf.xacro
+[0.712s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/launch/robot_state_publisher.launch.py
+[0.713s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/launch/show.launch.py
+[0.715s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/config/pal_robotiq_urdf.rviz
+[0.716s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/ament_index/resource_index/package_run_dependencies/pal_robotiq_description
+[0.716s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/ament_index/resource_index/parent_prefix_path/pal_robotiq_description
+[0.716s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/environment/ament_prefix_path.sh
+[0.716s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/environment/ament_prefix_path.dsv
+[0.716s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/environment/path.sh
+[0.717s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/environment/path.dsv
+[0.717s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/local_setup.bash
+[0.717s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/local_setup.sh
+[0.717s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/local_setup.zsh
+[0.718s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/local_setup.dsv
+[0.718s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/package.dsv
+[0.730s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/ament_index/resource_index/packages/pal_robotiq_description
+[0.730s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/cmake/pal_robotiq_descriptionConfig.cmake
+[0.730s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/cmake/pal_robotiq_descriptionConfig-version.cmake
+[0.730s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_robotiq_description/share/pal_robotiq_description/package.xml
+[0.849s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_robotiq_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_robotiq_description

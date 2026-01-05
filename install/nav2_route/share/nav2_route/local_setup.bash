@@ -1,0 +1,1 @@
+/home/ssalguero/tiago_ws/build/nav2_route/ament_cmake_environment_hooks/local_setup.bash

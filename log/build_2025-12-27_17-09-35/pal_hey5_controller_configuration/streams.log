@@ -1,0 +1,23 @@
+[0.389s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration -- -j16 -l16
+[0.956s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration -- -j16 -l16
+[0.962s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration
+[1.034s] -- Install configuration: ""
+[1.034s] -- Execute custom install script
+[1.034s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/config/pal_hey5_controller.yaml
+[1.034s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/launch/pal_hey5_controller.launch.py
+[1.034s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/ament_index/resource_index/package_run_dependencies/pal_hey5_controller_configuration
+[1.034s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/ament_index/resource_index/parent_prefix_path/pal_hey5_controller_configuration
+[1.034s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/environment/ament_prefix_path.sh
+[1.034s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/environment/ament_prefix_path.dsv
+[1.034s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/environment/path.sh
+[1.035s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/environment/path.dsv
+[1.035s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/local_setup.bash
+[1.035s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/local_setup.sh
+[1.035s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/local_setup.zsh
+[1.035s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/local_setup.dsv
+[1.035s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/package.dsv
+[1.037s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/ament_index/resource_index/packages/pal_hey5_controller_configuration
+[1.037s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/cmake/pal_hey5_controller_configurationConfig.cmake
+[1.039s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/cmake/pal_hey5_controller_configurationConfig-version.cmake
+[1.039s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/package.xml
+[1.089s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration

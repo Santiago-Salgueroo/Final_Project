@@ -1,0 +1,1 @@
+/home/ssalguero/tiago_ws/build/pal_navigation_cfg_params/ament_cmake_environment_hooks/local_setup.sh

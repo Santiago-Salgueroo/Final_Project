@@ -1,0 +1,114 @@
+[0.330s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_urdf_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake /home/ssalguero/tiago_ws/src/pal_urdf_utils -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/pal_urdf_utils
+[0.466s] -- The C compiler identification is GNU 11.4.0
+[0.835s] -- The CXX compiler identification is GNU 11.4.0
+[1.001s] -- Detecting C compiler ABI info
+[1.178s] -- Detecting C compiler ABI info - done
+[1.185s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.185s] -- Detecting C compile features
+[1.185s] -- Detecting C compile features - done
+[1.190s] -- Detecting CXX compiler ABI info
+[1.383s] -- Detecting CXX compiler ABI info - done
+[1.389s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.390s] -- Detecting CXX compile features
+[1.390s] -- Detecting CXX compile features - done
+[1.392s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[1.588s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.675s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.797s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.826s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.847s] -- Added test 'lint_cmake' to check CMake code style
+[1.858s] -- Added test 'xmllint' to check XML markup files
+[1.862s] -- Configuring done
+[1.870s] -- Generating done
+[1.872s] -- Build files have been written to: /home/ssalguero/tiago_ws/build/pal_urdf_utils
+[1.953s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_urdf_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake /home/ssalguero/tiago_ws/src/pal_urdf_utils -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/pal_urdf_utils
+[1.955s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_urdf_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_urdf_utils -- -j16 -l16
+[2.030s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_urdf_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_urdf_utils -- -j16 -l16
+[2.035s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_urdf_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_urdf_utils
+[2.074s] -- Install configuration: ""
+[2.075s] -- Execute custom install script
+[2.075s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/OS1-64.urdf.xacro
+[2.075s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/elp_rgb.gazebo.xacro
+[2.075s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/elp_rgb.urdf.xacro
+[2.080s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/imx179_camera.gazebo.xacro
+[2.090s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/openni.gazebo.xacro
+[2.103s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/openni_talos.gazebo.xacro
+[2.116s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/orbbec_astra.urdf.xacro
+[2.130s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/orbbec_astra_pro.gazebo.xacro
+[2.143s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/orbbec_astra_pro.urdf.xacro
+[2.156s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/realsense_d435.gazebo.xacro
+[2.170s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/realsense_d435.urdf.xacro
+[2.182s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/realsense_d435i.gazebo.xacro
+[2.196s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/realsense_d435i.urdf.xacro
+[2.209s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/realsense_d455.gazebo.xacro
+[2.222s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/realsense_d455.urdf.xacro
+[2.236s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/realsense_t265.gazebo.xacro
+[2.251s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/realsense_t265.urdf.xacro
+[2.262s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/rpi_camera.gazebo.xacro
+[2.273s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/structure_sensor.gazebo.xacro
+[2.286s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/structure_sensor.urdf.xacro
+[2.299s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/camera/xtion_pro_live.urdf.xacro
+[2.311s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/deg_to_rad.urdf.xacro
+[2.322s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/ati.urdf.xacro
+[2.345s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/ati_talos.gazebo.xacro
+[2.346s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/ati_talos.urdf.xacro
+[2.358s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/ft_sensor.gazebo.xacro
+[2.369s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/ft_sensor.urdf.xacro
+[2.379s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/ftsensor.ros2_control.xacro
+[2.389s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/rokubi.urdf.xacro
+[2.402s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/schunk.gazebo.xacro
+[2.414s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/ft_sensors/schunk.urdf.xacro
+[2.424s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/interaction_sensors/imu.gazebo.xacro
+[2.437s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/interaction_sensors/imu.urdf.xacro
+[2.447s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/interaction_sensors/imu_sensors.ros2_control.xacro
+[2.459s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/interaction_sensors/imu_talos.gazebo.xacro
+[2.471s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/interaction_sensors/imu_talos.urdf.xacro
+[2.484s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/interaction_sensors/microphone.urdf.xacro
+[2.498s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/hokuyo_urg_04lx_ug01_laser.gazebo.xacro
+[2.510s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/hokuyo_urg_04lx_ug01_laser.urdf.xacro
+[2.522s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/range.gazebo.xacro
+[2.535s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/range.urdf.xacro
+[2.548s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/sick_nanoscan3_laser.gazebo.xacro
+[2.559s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/sick_nanoscan3_laser.urdf.xacro
+[2.570s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/sick_tim551_laser.gazebo.xacro
+[2.579s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/sick_tim551_laser.urdf.xacro
+[2.590s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/sick_tim561_laser.gazebo.xacro
+[2.601s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/sick_tim561_laser.urdf.xacro
+[2.613s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/sick_tim571_laser.gazebo.xacro
+[2.625s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/sick_tim571_laser.urdf.xacro
+[2.635s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/ydlidar_tg15_laser.gazebo.xacro
+[2.646s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/ydlidar_tg15_laser.urdf.xacro
+[2.659s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/ydlidar_tg30_laser.gazebo.xacro
+[2.672s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/laser/ydlidar_tg30_laser.urdf.xacro
+[2.685s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/materials.urdf.xacro
+[2.699s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/urdf/pi.urdf.xacro
+[2.711s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/camera/elp_camera.stl
+[2.723s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/camera/head_front_camera.stl
+[2.738s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/camera/orbbec.STL
+[2.748s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/camera/os1_64.dae
+[2.759s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/camera/structure_sensor.stl
+[2.771s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/camera/t265.stl
+[2.786s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/camera/xtion_pro_live.dae
+[2.800s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/ft_sensors/ati_ft_sensor.stl
+[2.813s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/ft_sensors/rokubi_ft_sensor.stl
+[2.824s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/laser/hokuyo_urg_04lx_ug01.stl
+[2.836s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/laser/sick_tim551.stl
+[2.851s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/laser/srf05.stl
+[2.863s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/laser/ydlidar.dae
+[2.876s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/meshes/laser/ydlidar.stl
+[2.890s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/ament_index/resource_index/package_run_dependencies/pal_urdf_utils
+[2.903s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/ament_index/resource_index/parent_prefix_path/pal_urdf_utils
+[2.917s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/environment/ament_prefix_path.sh
+[2.930s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/environment/ament_prefix_path.dsv
+[2.942s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/environment/path.sh
+[2.955s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/environment/path.dsv
+[2.967s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/local_setup.bash
+[2.980s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/local_setup.sh
+[2.991s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/local_setup.zsh
+[3.005s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/local_setup.dsv
+[3.018s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/package.dsv
+[3.032s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/ament_index/resource_index/packages/pal_urdf_utils
+[3.048s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/cmake/pal_urdf_utilsConfig.cmake
+[3.060s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/cmake/pal_urdf_utilsConfig-version.cmake
+[3.074s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_urdf_utils/share/pal_urdf_utils/package.xml
+[3.091s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_urdf_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_urdf_utils

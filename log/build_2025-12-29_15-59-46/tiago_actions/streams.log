@@ -1,0 +1,18 @@
+[1.476s] Invoking command in '/home/ssalguero/tiago_ws/build/tiago_actions': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ssalguero/tiago_ws/build/tiago_actions/build --no-deps symlink_data
+[1.859s] running develop
+[2.014s] running egg_info
+[2.014s] writing tiago_actions.egg-info/PKG-INFO
+[2.015s] writing dependency_links to tiago_actions.egg-info/dependency_links.txt
+[2.016s] writing entry points to tiago_actions.egg-info/entry_points.txt
+[2.016s] writing requirements to tiago_actions.egg-info/requires.txt
+[2.017s] writing top-level names to tiago_actions.egg-info/top_level.txt
+[2.018s] reading manifest file 'tiago_actions.egg-info/SOURCES.txt'
+[2.019s] writing manifest file 'tiago_actions.egg-info/SOURCES.txt'
+[2.021s] running build_ext
+[2.023s] Creating /home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages/tiago-actions.egg-link (link to .)
+[2.023s] Installing motion_client_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+[2.024s] Installing moveit_action_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+[2.024s] 
+[2.024s] Installed /home/ssalguero/tiago_ws/build/tiago_actions
+[2.024s] running symlink_data
+[2.191s] Invoked command in '/home/ssalguero/tiago_ws/build/tiago_actions' returned '0': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ssalguero/tiago_ws/build/tiago_actions/build --no-deps symlink_data

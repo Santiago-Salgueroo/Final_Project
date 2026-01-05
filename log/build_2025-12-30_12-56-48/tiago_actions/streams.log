@@ -1,0 +1,26 @@
+[1.058s] Invoking command in '/home/ssalguero/tiago_ws/src/tiago_actions': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tiago_actions build --build-base /home/ssalguero/tiago_ws/build/tiago_actions/build install --record /home/ssalguero/tiago_ws/build/tiago_actions/install.log --single-version-externally-managed install_data
+[1.409s] running egg_info
+[1.411s] writing ../../build/tiago_actions/tiago_actions.egg-info/PKG-INFO
+[1.412s] writing dependency_links to ../../build/tiago_actions/tiago_actions.egg-info/dependency_links.txt
+[1.412s] writing entry points to ../../build/tiago_actions/tiago_actions.egg-info/entry_points.txt
+[1.413s] writing requirements to ../../build/tiago_actions/tiago_actions.egg-info/requires.txt
+[1.413s] writing top-level names to ../../build/tiago_actions/tiago_actions.egg-info/top_level.txt
+[1.415s] reading manifest file '../../build/tiago_actions/tiago_actions.egg-info/SOURCES.txt'
+[1.417s] writing manifest file '../../build/tiago_actions/tiago_actions.egg-info/SOURCES.txt'
+[1.417s] running build
+[1.417s] running build_py
+[1.418s] copying tiago_actions/moveit_cartesian_client.py -> /home/ssalguero/tiago_ws/build/tiago_actions/build/lib/tiago_actions
+[1.418s] running install
+[1.419s] running install_lib
+[1.421s] copying /home/ssalguero/tiago_ws/build/tiago_actions/build/lib/tiago_actions/moveit_cartesian_client.py -> /home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages/tiago_actions
+[1.422s] byte-compiling /home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages/tiago_actions/moveit_cartesian_client.py to moveit_cartesian_client.cpython-310.pyc
+[1.424s] running install_data
+[1.424s] running install_egg_info
+[1.431s] removing '/home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages/tiago_actions-0.0.0-py3.10.egg-info' (and everything under it)
+[1.432s] Copying ../../build/tiago_actions/tiago_actions.egg-info to /home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages/tiago_actions-0.0.0-py3.10.egg-info
+[1.434s] running install_scripts
+[1.465s] Installing motion_client_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+[1.466s] Installing moveit_action_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+[1.466s] Installing moveit_cartesian_client_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+[1.466s] writing list of installed files to '/home/ssalguero/tiago_ws/build/tiago_actions/install.log'
+[1.551s] Invoked command in '/home/ssalguero/tiago_ws/src/tiago_actions' returned '0': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_actions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tiago_actions build --build-base /home/ssalguero/tiago_ws/build/tiago_actions/build install --record /home/ssalguero/tiago_ws/build/tiago_actions/install.log --single-version-externally-managed install_data

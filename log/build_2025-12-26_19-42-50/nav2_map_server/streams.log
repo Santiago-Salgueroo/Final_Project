@@ -1,0 +1,151 @@
+[0.134s] Invoking command in '/home/ssalguero/tiago_ws/build/nav2_map_server': AMENT_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav2_util/lib:/home/ssalguero/tiago_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ssalguero/tiago_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ssalguero/tiago_ws/src/navigation2/nav2_map_server -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/nav2_map_server
+[0.259s] -- The C compiler identification is GNU 11.4.0
+[0.583s] -- The CXX compiler identification is GNU 11.4.0
+[0.795s] -- Detecting C compiler ABI info
+[0.916s] -- Detecting C compiler ABI info - done
+[0.920s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.921s] -- Detecting C compile features
+[0.921s] -- Detecting C compile features - done
+[0.924s] -- Detecting CXX compiler ABI info
+[1.044s] -- Detecting CXX compiler ABI info - done
+[1.049s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.049s] -- Detecting CXX compile features
+[1.049s] -- Detecting CXX compile features - done
+[1.056s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.209s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.269s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.349s] -- Found nav2_common: 1.1.20 (/home/ssalguero/tiago_ws/install/nav2_common/share/nav2_common/cmake)
+[1.354s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[1.498s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.510s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.526s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.544s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.569s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.648s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.656s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[1.698s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.716s] -- Looking for pthread.h
+[1.876s] -- Looking for pthread.h - found
+[1.877s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.024s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.025s] -- Found Threads: TRUE  
+[2.094s] -- Found rclcpp_lifecycle: 16.0.16 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[2.131s] -- Found rclcpp_components: 16.0.16 (/opt/ros/humble/share/rclcpp_components/cmake)
+[2.168s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.196s] -- Found nav2_msgs: 1.1.20 (/home/ssalguero/tiago_ws/install/nav2_msgs/share/nav2_msgs/cmake)
+[2.275s] -- Found yaml_cpp_vendor: 8.0.2 (/opt/ros/humble/share/yaml_cpp_vendor/cmake)
+[2.292s] -- Found tf2: 0.25.17 (/opt/ros/humble/share/tf2/cmake)
+[2.294s] -- Found nav2_util: 1.1.20 (/home/ssalguero/tiago_ws/install/nav2_util/share/nav2_util/cmake)
+[2.415s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.416s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.416s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.626s] -- Found GRAPHICSMAGICKCPP: /usr/include/GraphicsMagick  
+[2.626s] -- Setting build type to Release as none was specified.
+[2.825s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.499s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[5.518s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[5.534s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[5.554s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.555s] -- Configured cppcheck include dirs: /home/ssalguero/tiago_ws/src/navigation2/nav2_map_server/include
+[5.555s] -- Configured cppcheck exclude dirs and/or files: 
+[5.560s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[5.561s] -- Configured cpplint exclude dirs and/or files: 
+[5.564s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.568s] -- Added test 'lint_cmake' to check CMake code style
+[5.572s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.580s] -- Added test 'uncrustify' to check C / C++ code style
+[5.581s] -- Configured uncrustify additional arguments: 
+[5.585s] -- Added test 'xmllint' to check XML markup files
+[5.596s] -- Configuring done
+[6.152s] -- Generating done
+[6.219s] -- Build files have been written to: /home/ssalguero/tiago_ws/build/nav2_map_server
+[6.255s] Invoked command in '/home/ssalguero/tiago_ws/build/nav2_map_server' returned '0': AMENT_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav2_util/lib:/home/ssalguero/tiago_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ssalguero/tiago_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ssalguero/tiago_ws/src/navigation2/nav2_map_server -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/nav2_map_server
+[6.259s] Invoking command in '/home/ssalguero/tiago_ws/build/nav2_map_server': AMENT_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav2_util/lib:/home/ssalguero/tiago_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ssalguero/tiago_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/nav2_map_server -- -j16 -l16
+[6.340s] [  5%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[6.341s] [  5%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[6.341s] [  8%] [32mBuilding CXX object CMakeFiles/map_io.dir/src/map_io.cpp.o[0m
+[6.341s] [ 11%] [32mBuilding CXX object CMakeFiles/map_io.dir/src/map_mode.cpp.o[0m
+[7.425s] [ 13%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[7.500s] [ 13%] Built target gtest_main
+[16.212s] [ 16%] [32m[1mLinking CXX shared library libmap_io.so[0m
+[17.932s] [ 16%] Built target map_io
+[18.000s] [ 19%] [32mBuilding CXX object CMakeFiles/map_server_core.dir/src/map_server/map_server.cpp.o[0m
+[18.027s] [ 22%] [32mBuilding CXX object CMakeFiles/map_server_core.dir/src/map_saver/map_saver.cpp.o[0m
+[18.034s] [ 25%] [32mBuilding CXX object test/component/CMakeFiles/test_map_saver_publisher.dir/__/test_constants.cpp.o[0m
+[18.039s] [ 27%] [32mBuilding CXX object test/component/CMakeFiles/test_map_saver_publisher.dir/test_map_saver_publisher.cpp.o[0m
+[18.040s] [ 30%] [32mBuilding CXX object CMakeFiles/map_server_core.dir/src/costmap_filter_info/costmap_filter_info_server.cpp.o[0m
+[18.313s] [ 33%] [32m[1mLinking CXX static library libgtest.a[0m
+[18.458s] [ 33%] Built target gtest
+[18.539s] [ 36%] [32mBuilding CXX object test/map_saver_cli/CMakeFiles/test_map_saver_cli.dir/test_map_saver_cli.cpp.o[0m
+[18.552s] [ 41%] [32mBuilding CXX object test/unit/CMakeFiles/test_map_io.dir/test_map_io.cpp.o[0m
+[18.552s] [ 41%] [32mBuilding CXX object test/map_saver_cli/CMakeFiles/test_map_saver_cli.dir/__/test_constants.cpp.o[0m
+[18.556s] [ 44%] [32mBuilding CXX object test/unit/CMakeFiles/test_map_io.dir/__/test_constants.cpp.o[0m
+[35.941s] [ 47%] [32m[1mLinking CXX executable test_map_saver_publisher[0m
+[37.461s] [ 47%] Built target test_map_saver_publisher
+[39.201s] [ 50%] [32m[1mLinking CXX executable test_map_io[0m
+[40.518s] [ 50%] Built target test_map_io
+[41.207s] [ 52%] [32m[1mLinking CXX executable test_map_saver_cli[0m
+[42.631s] [ 52%] Built target test_map_saver_cli
+[49.843s] [ 55%] [32m[1mLinking CXX shared library libmap_server_core.so[0m
+[50.990s] [ 55%] Built target map_server_core
+[51.059s] [ 58%] [32mBuilding CXX object CMakeFiles/map_saver_cli.dir/src/map_saver/main_cli.cpp.o[0m
+[51.098s] [ 61%] [32mBuilding CXX object CMakeFiles/map_server.dir/src/map_server/main.cpp.o[0m
+[57.825s] [ 63%] [32m[1mLinking CXX executable map_server[0m
+[58.374s] [ 66%] [32m[1mLinking CXX executable map_saver_cli[0m
+[58.543s] [ 66%] Built target map_server
+[59.071s] [ 66%] Built target map_saver_cli
+[59.111s] [ 69%] [32mBuilding CXX object test/component/CMakeFiles/test_map_saver_node.dir/test_map_saver_node.cpp.o[0m
+[67.677s] [ 72%] [32mBuilding CXX object test/component/CMakeFiles/test_map_saver_node.dir/__/test_constants.cpp.o[0m
+[67.870s] [ 75%] [32m[1mLinking CXX executable test_map_saver_node[0m
+[68.408s] [ 75%] Built target test_map_saver_node
+[68.442s] [ 83%] [32mBuilding CXX object CMakeFiles/costmap_filter_info_server.dir/src/costmap_filter_info/main.cpp.o[0m
+[68.443s] [ 83%] [32mBuilding CXX object test/component/CMakeFiles/test_map_server_node.dir/__/test_constants.cpp.o[0m
+[68.443s] [ 88%] [32mBuilding CXX object CMakeFiles/map_saver_server.dir/src/map_saver/main_server.cpp.o[0m
+[68.443s] [ 88%] [32mBuilding CXX object test/unit/CMakeFiles/test_costmap_filter_info_server.dir/test_costmap_filter_info_server.cpp.o[0m
+[68.443s] [ 88%] [32mBuilding CXX object test/component/CMakeFiles/test_map_server_node.dir/test_map_server_node.cpp.o[0m
+[73.761s] [ 91%] [32m[1mLinking CXX executable costmap_filter_info_server[0m
+[73.852s] [ 94%] [32m[1mLinking CXX executable map_saver_server[0m
+[74.537s] [ 94%] Built target costmap_filter_info_server
+[75.235s] [ 94%] Built target map_saver_server
+[82.924s] [ 97%] [32m[1mLinking CXX executable test_map_server_node[0m
+[84.390s] [ 97%] Built target test_map_server_node
+[91.281s] [100%] [32m[1mLinking CXX executable test_costmap_filter_info_server[0m
+[91.925s] [100%] Built target test_costmap_filter_info_server
+[91.945s] Invoked command in '/home/ssalguero/tiago_ws/build/nav2_map_server' returned '0': AMENT_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav2_util/lib:/home/ssalguero/tiago_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ssalguero/tiago_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/nav2_map_server -- -j16 -l16
+[91.947s] Invoking command in '/home/ssalguero/tiago_ws/build/nav2_map_server': AMENT_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav2_util/lib:/home/ssalguero/tiago_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ssalguero/tiago_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/nav2_map_server
+[91.957s] -- Install configuration: "Release"
+[91.958s] -- Execute custom install script
+[91.959s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/lib/libmap_server_core.so
+[91.977s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/lib/libmap_io.so
+[91.993s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/lib/nav2_map_server/map_server
+[92.008s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/lib/nav2_map_server/map_saver_cli
+[92.024s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/lib/nav2_map_server/map_saver_server
+[92.038s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/lib/nav2_map_server/costmap_filter_info_server
+[92.052s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/include//nav2_map_server/costmap_filter_info_server.hpp
+[92.065s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/include//nav2_map_server/map_io.hpp
+[92.079s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/include//nav2_map_server/map_mode.hpp
+[92.093s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/include//nav2_map_server/map_saver.hpp
+[92.106s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/include//nav2_map_server/map_server.hpp
+[92.121s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/launch/map_saver_server.launch.py
+[92.135s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/environment/library_path.sh
+[92.149s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/environment/library_path.dsv
+[92.167s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/ament_index/resource_index/package_run_dependencies/nav2_map_server
+[92.182s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/ament_index/resource_index/parent_prefix_path/nav2_map_server
+[92.195s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/environment/ament_prefix_path.sh
+[92.208s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/environment/ament_prefix_path.dsv
+[92.222s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/environment/path.sh
+[92.234s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/environment/path.dsv
+[92.247s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/local_setup.bash
+[92.259s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/local_setup.sh
+[92.273s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/local_setup.zsh
+[92.285s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/local_setup.dsv
+[92.299s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/package.dsv
+[92.314s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/ament_index/resource_index/packages/nav2_map_server
+[92.328s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/ament_index/resource_index/rclcpp_components/nav2_map_server
+[92.341s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/cmake/ament_cmake_export_include_directories-extras.cmake
+[92.353s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/cmake/ament_cmake_export_libraries-extras.cmake
+[92.367s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/cmake/ament_cmake_export_dependencies-extras.cmake
+[92.380s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/cmake/nav2_map_serverConfig.cmake
+[92.392s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/cmake/nav2_map_serverConfig-version.cmake
+[92.404s] -- Symlinking: /home/ssalguero/tiago_ws/install/nav2_map_server/share/nav2_map_server/package.xml
+[92.420s] Invoked command in '/home/ssalguero/tiago_ws/build/nav2_map_server' returned '0': AMENT_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav2_util:/home/ssalguero/tiago_ws/install/nav2_msgs:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav2_util/lib:/home/ssalguero/tiago_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ssalguero/tiago_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/nav2_map_server

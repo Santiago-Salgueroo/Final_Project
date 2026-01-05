@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing tiago_actions.egg-info/PKG-INFO
+writing dependency_links to tiago_actions.egg-info/dependency_links.txt
+writing entry points to tiago_actions.egg-info/entry_points.txt
+writing requirements to tiago_actions.egg-info/requires.txt
+writing top-level names to tiago_actions.egg-info/top_level.txt
+reading manifest file 'tiago_actions.egg-info/SOURCES.txt'
+writing manifest file 'tiago_actions.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ssalguero/tiago_ws/install/tiago_actions/lib/python3.10/site-packages/tiago-actions.egg-link (link to .)
+Installing motion_client_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+Installing moveit_action_controller script to /home/ssalguero/tiago_ws/install/tiago_actions/lib/tiago_actions
+
+Installed /home/ssalguero/tiago_ws/build/tiago_actions
+running symlink_data
+symbolically linking /home/ssalguero/tiago_ws/build/tiago_actions/resource/tiago_actions -> /home/ssalguero/tiago_ws/install/tiago_actions/share/ament_index/resource_index/packages
+symbolically linking /home/ssalguero/tiago_ws/build/tiago_actions/package.xml -> /home/ssalguero/tiago_ws/install/tiago_actions/share/tiago_actions

@@ -1,0 +1,15 @@
+{
+  "package_name": "play_motion2_msgs",
+  "non_idl_tuples": [
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:msg/Motion.msg",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:srv/AddMotion.srv",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:srv/GetMotionInfo.srv",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:srv/IsMotionReady.srv",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:srv/IsJointListReady.srv",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:srv/ListMotions.srv",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:srv/RemoveMotion.srv",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:srv/SaveMotion.srv",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:action/PlayMotion2.action",
+    "/home/ssalguero/tiago_ws/src/play_motion2/play_motion2_msgs:action/PlayMotion2Raw.action"
+  ]
+}

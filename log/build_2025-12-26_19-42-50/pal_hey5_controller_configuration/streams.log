@@ -1,0 +1,49 @@
+[0.327s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake /home/ssalguero/tiago_ws/src/pal_hey5/pal_hey5_controller_configuration -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration
+[0.461s] -- The C compiler identification is GNU 11.4.0
+[0.814s] -- The CXX compiler identification is GNU 11.4.0
+[0.985s] -- Detecting C compiler ABI info
+[1.156s] -- Detecting C compiler ABI info - done
+[1.164s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.164s] -- Detecting C compile features
+[1.165s] -- Detecting C compile features - done
+[1.169s] -- Detecting CXX compiler ABI info
+[1.376s] -- Detecting CXX compiler ABI info - done
+[1.383s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.383s] -- Detecting CXX compile features
+[1.384s] -- Detecting CXX compile features - done
+[1.387s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[1.586s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.673s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.712s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.823s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.826s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.828s] -- Added test 'lint_cmake' to check CMake code style
+[1.830s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.832s] -- Added test 'xmllint' to check XML markup files
+[1.836s] -- Configuring done
+[1.848s] -- Generating done
+[1.848s] -- Build files have been written to: /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration
+[1.865s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake /home/ssalguero/tiago_ws/src/pal_hey5/pal_hey5_controller_configuration -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration
+[1.870s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration -- -j16 -l16
+[1.971s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration -- -j16 -l16
+[1.976s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration
+[1.998s] -- Install configuration: ""
+[1.999s] -- Execute custom install script
+[1.999s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/config/pal_hey5_controller.yaml
+[2.000s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/launch/pal_hey5_controller.launch.py
+[2.014s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/ament_index/resource_index/package_run_dependencies/pal_hey5_controller_configuration
+[2.031s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/ament_index/resource_index/parent_prefix_path/pal_hey5_controller_configuration
+[2.044s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/environment/ament_prefix_path.sh
+[2.058s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/environment/ament_prefix_path.dsv
+[2.068s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/environment/path.sh
+[2.082s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/environment/path.dsv
+[2.094s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/local_setup.bash
+[2.108s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/local_setup.sh
+[2.123s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/local_setup.zsh
+[2.134s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/local_setup.dsv
+[2.148s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/package.dsv
+[2.161s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/ament_index/resource_index/packages/pal_hey5_controller_configuration
+[2.175s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/cmake/pal_hey5_controller_configurationConfig.cmake
+[2.187s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/cmake/pal_hey5_controller_configurationConfig-version.cmake
+[2.200s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration/share/pal_hey5_controller_configuration/package.xml
+[2.221s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_hey5_controller_configuration

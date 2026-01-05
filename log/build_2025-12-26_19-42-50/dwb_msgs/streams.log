@@ -1,0 +1,424 @@
+[0.078s] Invoking command in '/home/ssalguero/tiago_ws/build/dwb_msgs': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/ssalguero/tiago_ws/src/navigation2/nav2_dwb_controller/dwb_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/dwb_msgs
+[0.201s] -- The C compiler identification is GNU 11.4.0
+[0.498s] -- The CXX compiler identification is GNU 11.4.0
+[0.898s] -- Detecting C compiler ABI info
+[1.038s] -- Detecting C compiler ABI info - done
+[1.045s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.045s] -- Detecting C compile features
+[1.045s] -- Detecting C compile features - done
+[1.048s] -- Detecting CXX compiler ABI info
+[1.205s] -- Detecting CXX compiler ABI info - done
+[1.213s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.213s] -- Detecting CXX compile features
+[1.214s] -- Detecting CXX compile features - done
+[1.221s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[1.419s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.498s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.767s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.778s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.791s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.809s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.837s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.861s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.884s] -- Found nav_2d_msgs: 1.1.20 (/home/ssalguero/tiago_ws/install/nav_2d_msgs/share/nav_2d_msgs/cmake)
+[1.898s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.914s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.269s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.733s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.894s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.002s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.007s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.357s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.357s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.357s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.357s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.381s] -- Found PythonExtra: .so  
+[3.537s] -- Configuring done
+[3.657s] -- Generating done
+[3.679s] -- Build files have been written to: /home/ssalguero/tiago_ws/build/dwb_msgs
+[3.712s] Invoked command in '/home/ssalguero/tiago_ws/build/dwb_msgs' returned '0': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/ssalguero/tiago_ws/src/navigation2/nav2_dwb_controller/dwb_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/dwb_msgs
+[3.713s] Invoking command in '/home/ssalguero/tiago_ws/build/dwb_msgs': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/dwb_msgs -- -j16 -l16
+[3.775s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.790s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.813s] [  2%] Built target ament_cmake_python_symlink_dwb_msgs
+[4.285s] running egg_info
+[4.286s] creating dwb_msgs.egg-info
+[4.287s] writing dwb_msgs.egg-info/PKG-INFO
+[4.288s] writing dependency_links to dwb_msgs.egg-info/dependency_links.txt
+[4.288s] writing top-level names to dwb_msgs.egg-info/top_level.txt
+[4.288s] writing manifest file 'dwb_msgs.egg-info/SOURCES.txt'
+[4.296s] reading manifest file 'dwb_msgs.egg-info/SOURCES.txt'
+[4.301s] writing manifest file 'dwb_msgs.egg-info/SOURCES.txt'
+[4.412s] [  2%] Built target ament_cmake_python_build_dwb_msgs_egg
+[5.200s] [  2%] Built target dwb_msgs__cpp
+[5.214s] [  3%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.225s] [  4%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.228s] [  5%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.270s] [  6%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/msg/detail/trajectory_score__functions.c.o[0m
+[5.270s] [  7%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/debug_local_plan__functions.c.o[0m
+[5.270s] [  8%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/msg/detail/critic_score__functions.c.o[0m
+[5.271s] [  9%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/msg/detail/local_plan_evaluation__functions.c.o[0m
+[5.271s] [ 10%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/msg/detail/trajectory2_d__functions.c.o[0m
+[5.272s] [ 11%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/generate_twists__functions.c.o[0m
+[5.277s] [ 12%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/get_critic_score__functions.c.o[0m
+[5.281s] [ 13%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/generate_trajectory__functions.c.o[0m
+[5.291s] [ 14%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/score_trajectory__functions.c.o[0m
+[5.405s] [ 15%] [32m[1mLinking C shared library libdwb_msgs__rosidl_generator_c.so[0m
+[5.529s] [ 15%] Built target dwb_msgs__rosidl_generator_c
+[5.549s] [ 18%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.549s] [ 18%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.550s] [ 18%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.100s] [ 20%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/msg/trajectory2_d__type_support.cpp.o[0m
+[6.100s] [ 21%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/msg/critic_score__type_support.cpp.o[0m
+[6.104s] [ 22%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/debug_local_plan__type_support.cpp.o[0m
+[6.106s] [ 23%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/generate_trajectory__type_support.cpp.o[0m
+[6.108s] [ 24%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/msg/local_plan_evaluation__type_support.cpp.o[0m
+[6.109s] [ 25%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/msg/trajectory_score__type_support.cpp.o[0m
+[6.116s] [ 26%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/generate_twists__type_support.cpp.o[0m
+[6.119s] [ 27%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/score_trajectory__type_support.cpp.o[0m
+[6.119s] [ 28%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/get_critic_score__type_support.cpp.o[0m
+[6.381s] [ 29%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/msg/detail/critic_score__type_support.cpp.o[0m
+[6.425s] [ 30%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/msg/detail/local_plan_evaluation__type_support.cpp.o[0m
+[6.437s] [ 31%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/msg/detail/trajectory2_d__type_support.cpp.o[0m
+[6.496s] [ 32%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/msg/critic_score__type_support.cpp.o[0m
+[6.504s] [ 33%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/msg/detail/trajectory_score__type_support.cpp.o[0m
+[6.525s] [ 34%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/debug_local_plan__type_support.cpp.o[0m
+[6.600s] [ 35%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/msg/local_plan_evaluation__type_support.cpp.o[0m
+[6.678s] [ 36%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/generate_trajectory__type_support.cpp.o[0m
+[6.681s] [ 37%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/msg/trajectory2_d__type_support.cpp.o[0m
+[6.717s] [ 38%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/generate_twists__type_support.cpp.o[0m
+[6.725s] [ 40%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/msg/trajectory_score__type_support.cpp.o[0m
+[6.804s] [ 41%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/get_critic_score__type_support.cpp.o[0m
+[6.808s] [ 42%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/debug_local_plan__type_support.cpp.o[0m
+[6.821s] [ 43%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/generate_trajectory__type_support.cpp.o[0m
+[6.823s] [ 44%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/score_trajectory__type_support.cpp.o[0m
+[6.891s] [ 45%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/generate_twists__type_support.cpp.o[0m
+[6.911s] [ 46%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_cpp.so[0m
+[6.920s] [ 47%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/msg/detail/dds_fastrtps/critic_score__type_support.cpp.o[0m
+[6.924s] [ 48%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/msg/detail/dds_fastrtps/local_plan_evaluation__type_support.cpp.o[0m
+[6.938s] [ 49%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/msg/detail/dds_fastrtps/trajectory2_d__type_support.cpp.o[0m
+[6.972s] [ 50%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/get_critic_score__type_support.cpp.o[0m
+[7.098s] [ 51%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/score_trajectory__type_support.cpp.o[0m
+[7.137s] [ 52%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/msg/detail/dds_fastrtps/trajectory_score__type_support.cpp.o[0m
+[7.211s] [ 53%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_c.so[0m
+[7.229s] [ 54%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/debug_local_plan__type_support.cpp.o[0m
+[7.244s] [ 55%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/msg/detail/critic_score__type_support.c.o[0m
+[7.255s] [ 56%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/msg/detail/critic_score__type_support_c.cpp.o[0m
+[7.298s] [ 57%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/msg/detail/local_plan_evaluation__type_support_c.cpp.o[0m
+[7.370s] [ 58%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/msg/detail/trajectory2_d__type_support_c.cpp.o[0m
+[7.372s] [ 60%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/msg/detail/local_plan_evaluation__type_support.c.o[0m
+[7.397s] [ 61%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/msg/detail/trajectory_score__type_support_c.cpp.o[0m
+[7.455s] [ 62%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/debug_local_plan__type_support_c.cpp.o[0m
+[7.487s] [ 62%] Built target dwb_msgs__rosidl_typesupport_cpp
+[7.517s] [ 63%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/msg/detail/trajectory2_d__type_support.c.o[0m
+[7.533s] [ 64%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/generate_trajectory__type_support.cpp.o[0m
+[7.597s] [ 65%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/generate_trajectory__type_support_c.cpp.o[0m
+[7.661s] [ 66%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/msg/detail/trajectory_score__type_support.c.o[0m
+[7.675s] [ 67%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/debug_local_plan__type_support.c.o[0m
+[7.677s] [ 68%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[7.758s] [ 69%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/generate_twists__type_support.cpp.o[0m
+[7.780s] [ 69%] Built target dwb_msgs__rosidl_typesupport_c
+[7.783s] [ 70%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/generate_trajectory__type_support.c.o[0m
+[7.810s] [ 71%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/generate_twists__type_support_c.cpp.o[0m
+[7.831s] [ 72%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/generate_twists__type_support.c.o[0m
+[7.928s] [ 73%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/get_critic_score__type_support.c.o[0m
+[7.945s] [ 74%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/get_critic_score__type_support.cpp.o[0m
+[7.957s] [ 75%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/get_critic_score__type_support_c.cpp.o[0m
+[7.976s] [ 76%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/score_trajectory__type_support.c.o[0m
+[8.010s] [ 77%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/score_trajectory__type_support_c.cpp.o[0m
+[8.011s] [ 78%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/score_trajectory__type_support.cpp.o[0m
+[8.092s] [ 80%] [32m[1mLinking C shared library libdwb_msgs__rosidl_typesupport_introspection_c.so[0m
+[8.328s] [ 80%] Built target dwb_msgs__rosidl_typesupport_introspection_c
+[8.442s] [ 80%] Built target dwb_msgs__rosidl_typesupport_introspection_cpp
+[8.575s] [ 81%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[8.612s] [ 82%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[8.764s] [ 82%] Built target dwb_msgs__rosidl_typesupport_fastrtps_c
+[8.821s] [ 82%] Built target dwb_msgs__rosidl_typesupport_fastrtps_cpp
+[8.854s] [ 82%] Built target dwb_msgs
+[8.884s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[11.034s] [ 83%] Built target dwb_msgs__py
+[11.073s] [ 84%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/msg/_critic_score_s.c.o[0m
+[11.078s] [ 85%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/msg/_local_plan_evaluation_s.c.o[0m
+[11.091s] [ 86%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_debug_local_plan_s.c.o[0m
+[11.092s] [ 87%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/msg/_trajectory2_d_s.c.o[0m
+[11.097s] [ 88%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/msg/_trajectory_score_s.c.o[0m
+[11.108s] [ 89%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_generate_trajectory_s.c.o[0m
+[11.129s] [ 90%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_generate_twists_s.c.o[0m
+[11.141s] [ 91%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_score_trajectory_s.c.o[0m
+[11.143s] [ 92%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_get_critic_score_s.c.o[0m
+[11.426s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/dwb_msgs/libdwb_msgs__rosidl_generator_py.so[0m
+[11.641s] [ 93%] Built target dwb_msgs__rosidl_generator_py
+[11.682s] [ 94%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[11.686s] [ 95%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[11.700s] [ 96%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[11.944s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[12.023s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[12.037s] [100%] [32m[1mLinking C shared library rosidl_generator_py/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[12.160s] [100%] Built target dwb_msgs__rosidl_typesupport_fastrtps_c__pyext
+[12.205s] [100%] Built target dwb_msgs__rosidl_typesupport_introspection_c__pyext
+[12.217s] [100%] Built target dwb_msgs__rosidl_typesupport_c__pyext
+[12.286s] Invoked command in '/home/ssalguero/tiago_ws/build/dwb_msgs' returned '0': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/dwb_msgs -- -j16 -l16
+[12.286s] Invoking command in '/home/ssalguero/tiago_ws/build/dwb_msgs': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/dwb_msgs
+[12.292s] -- Install configuration: ""
+[12.294s] -- Execute custom install script
+[12.298s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/ament_index/resource_index/rosidl_interfaces/dwb_msgs
+[12.320s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/critic_score.h
+[12.335s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__functions.h
+[12.351s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__struct.h
+[12.372s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.h
+[12.385s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__functions.h
+[12.398s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__struct.h
+[12.417s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.h
+[12.428s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__functions.h
+[12.446s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__struct.h
+[12.461s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.h
+[12.478s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__functions.h
+[12.494s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__struct.h
+[12.510s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.h
+[12.529s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/local_plan_evaluation.h
+[12.548s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_generator_c__visibility_control.h
+[12.567s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory2_d.h
+[12.584s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory_score.h
+[12.609s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/debug_local_plan.h
+[12.636s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__functions.h
+[12.660s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__struct.h
+[12.688s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.h
+[12.712s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__functions.h
+[12.739s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__struct.h
+[12.761s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.h
+[12.794s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__functions.h
+[12.822s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__struct.h
+[12.849s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.h
+[12.882s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__functions.h
+[12.903s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__struct.h
+[12.922s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.h
+[12.941s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__functions.h
+[12.965s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__struct.h
+[12.990s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.h
+[13.006s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_trajectory.h
+[13.038s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_twists.h
+[13.075s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/get_critic_score.h
+[13.094s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/score_trajectory.h
+[13.111s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/environment/library_path.sh
+[13.150s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/environment/library_path.dsv
+[13.166s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_fastrtps_c.h
+[13.202s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_fastrtps_c.h
+[13.251s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_fastrtps_c.h
+[13.285s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_fastrtps_c.h
+[13.314s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[13.344s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_fastrtps_c.h
+[13.374s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_fastrtps_c.h
+[13.401s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_fastrtps_c.h
+[13.426s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_fastrtps_c.h
+[13.461s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_fastrtps_c.h
+[13.473s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/critic_score.hpp
+[13.494s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__builder.hpp
+[13.515s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__struct.hpp
+[13.536s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__traits.hpp
+[13.557s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.hpp
+[13.581s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__builder.hpp
+[13.609s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__struct.hpp
+[13.631s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__traits.hpp
+[13.659s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.hpp
+[13.694s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__builder.hpp
+[13.717s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__struct.hpp
+[13.734s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__traits.hpp
+[13.768s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.hpp
+[13.803s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__builder.hpp
+[13.830s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__struct.hpp
+[13.849s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__traits.hpp
+[13.885s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.hpp
+[13.914s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/local_plan_evaluation.hpp
+[13.951s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[14.006s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory2_d.hpp
+[14.021s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory_score.hpp
+[14.048s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/debug_local_plan.hpp
+[14.081s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__builder.hpp
+[14.103s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__struct.hpp
+[14.128s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__traits.hpp
+[14.163s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.hpp
+[14.189s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__builder.hpp
+[14.216s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__struct.hpp
+[14.235s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__traits.hpp
+[14.253s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.hpp
+[14.270s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__builder.hpp
+[14.302s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__struct.hpp
+[14.321s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__traits.hpp
+[14.361s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.hpp
+[14.374s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__builder.hpp
+[14.401s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__struct.hpp
+[14.449s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__traits.hpp
+[14.483s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.hpp
+[14.498s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__builder.hpp
+[14.514s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__struct.hpp
+[14.531s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__traits.hpp
+[14.569s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.hpp
+[14.587s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_trajectory.hpp
+[14.636s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_twists.hpp
+[14.654s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/get_critic_score.hpp
+[14.701s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/score_trajectory.hpp
+[14.744s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_fastrtps_cpp.hpp
+[14.767s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_fastrtps_cpp.hpp
+[14.802s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[14.825s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_fastrtps_cpp.hpp
+[14.844s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[14.887s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_fastrtps_cpp.hpp
+[14.914s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[14.943s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_fastrtps_cpp.hpp
+[14.978s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_fastrtps_cpp.hpp
+[15.017s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[15.046s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_introspection_c.h
+[15.065s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_introspection_c.h
+[15.084s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_introspection_c.h
+[15.103s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_introspection_c.h
+[15.122s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[15.140s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_introspection_c.h
+[15.161s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_introspection_c.h
+[15.188s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_introspection_c.h
+[15.205s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_introspection_c.h
+[15.227s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_introspection_c.h
+[15.261s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_introspection_cpp.hpp
+[15.278s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_introspection_cpp.hpp
+[15.306s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_introspection_cpp.hpp
+[15.326s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_introspection_cpp.hpp
+[15.343s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_introspection_cpp.hpp
+[15.367s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[15.382s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_introspection_cpp.hpp
+[15.398s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_introspection_cpp.hpp
+[15.420s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[15.444s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/environment/pythonpath.sh
+[15.461s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/environment/pythonpath.dsv
+[15.517s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.20-py3.10.egg-info/PKG-INFO
+[15.536s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.20-py3.10.egg-info/SOURCES.txt
+[15.552s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.20-py3.10.egg-info/dependency_links.txt
+[15.573s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs-1.1.20-py3.10.egg-info/top_level.txt
+[15.596s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/__init__.py
+[15.615s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_c.c
+[15.637s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[15.655s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[15.672s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[15.709s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[15.743s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[15.778s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/libdwb_msgs__rosidl_generator_py.so
+[15.812s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/__init__.py
+[15.837s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_critic_score.py
+[15.869s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_critic_score_s.c
+[15.893s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_local_plan_evaluation.py
+[15.926s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_local_plan_evaluation_s.c
+[15.959s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory2_d.py
+[15.981s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory2_d_s.c
+[16.002s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory_score.py
+[16.030s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory_score_s.c
+[16.049s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/__init__.py
+[16.081s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_debug_local_plan.py
+[16.121s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_debug_local_plan_s.c
+[16.141s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_trajectory.py
+[16.166s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_trajectory_s.c
+[16.192s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_twists.py
+[16.233s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_twists_s.c
+[16.253s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_get_critic_score.py
+[16.270s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_get_critic_score_s.c
+[16.289s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_score_trajectory.py
+[16.309s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_score_trajectory_s.c
+[16.334s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[16.334s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[16.334s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[16.336s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/msg/CriticScore.idl
+[16.374s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/msg/LocalPlanEvaluation.idl
+[16.410s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/msg/Trajectory2D.idl
+[16.434s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/msg/TrajectoryScore.idl
+[16.467s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan.idl
+[16.486s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory.idl
+[16.503s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists.idl
+[16.521s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore.idl
+[16.541s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory.idl
+[16.563s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/msg/CriticScore.msg
+[16.596s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/msg/LocalPlanEvaluation.msg
+[16.626s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/msg/Trajectory2D.msg
+[16.664s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/msg/TrajectoryScore.msg
+[16.702s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan.srv
+[16.733s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan_Request.msg
+[16.770s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan_Response.msg
+[16.797s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory.srv
+[16.820s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory_Request.msg
+[16.865s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory_Response.msg
+[16.890s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists.srv
+[16.909s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists_Request.msg
+[16.930s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists_Response.msg
+[16.949s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore.srv
+[16.973s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore_Request.msg
+[16.985s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore_Response.msg
+[17.007s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory.srv
+[17.024s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory_Request.msg
+[17.040s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory_Response.msg
+[17.064s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/ament_index/resource_index/package_run_dependencies/dwb_msgs
+[17.086s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/ament_index/resource_index/parent_prefix_path/dwb_msgs
+[17.108s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/environment/ament_prefix_path.sh
+[17.136s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/environment/ament_prefix_path.dsv
+[17.163s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/environment/path.sh
+[17.184s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/environment/path.dsv
+[17.206s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/local_setup.bash
+[17.228s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/local_setup.sh
+[17.253s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/local_setup.zsh
+[17.279s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/local_setup.dsv
+[17.308s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/package.dsv
+[17.332s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/ament_index/resource_index/packages/dwb_msgs
+[17.357s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake-extras.cmake
+[17.383s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[17.409s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[17.430s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[17.450s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[17.472s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[17.500s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[17.541s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgsConfig.cmake
+[17.558s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgsConfig-version.cmake
+[17.582s] -- Symlinking: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/package.xml
+[17.604s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_c.so
+[17.605s] -- Set runtime path of "/home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_c.so" to ""
+[17.605s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_c.so
+[17.606s] -- Set runtime path of "/home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[17.607s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_cpp.so
+[17.608s] -- Set runtime path of "/home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[17.609s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_c.so
+[17.610s] -- Set runtime path of "/home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_c.so" to ""
+[17.610s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_c.so
+[17.611s] -- Set runtime path of "/home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_c.so" to ""
+[17.611s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_cpp.so
+[17.612s] -- Set runtime path of "/home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[17.613s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_cpp.so
+[17.614s] -- Set runtime path of "/home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_cpp.so" to ""
+[17.709s] Listing '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs'...
+[17.709s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/__init__.py'...
+[17.709s] Listing '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg'...
+[17.709s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/__init__.py'...
+[17.709s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_critic_score.py'...
+[17.709s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_local_plan_evaluation.py'...
+[17.709s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory2_d.py'...
+[17.709s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/msg/_trajectory_score.py'...
+[17.710s] Listing '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv'...
+[17.710s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/__init__.py'...
+[17.710s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_debug_local_plan.py'...
+[17.710s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_trajectory.py'...
+[17.710s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_generate_twists.py'...
+[17.710s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_get_critic_score.py'...
+[17.710s] Compiling '/home/ssalguero/tiago_ws/install/dwb_msgs/local/lib/python3.10/dist-packages/dwb_msgs/srv/_score_trajectory.py'...
+[17.720s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_py.so
+[17.721s] -- Set runtime path of "/home/ssalguero/tiago_ws/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_py.so" to ""
+[17.721s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cExport.cmake
+[17.722s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cExport-noconfig.cmake
+[17.723s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[17.723s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[17.724s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cppExport.cmake
+[17.724s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[17.729s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[17.729s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cExport.cmake
+[17.729s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[17.730s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cExport.cmake
+[17.730s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[17.730s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[17.730s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[17.730s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cppExport.cmake
+[17.730s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[17.730s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_pyExport.cmake
+[17.730s] -- Installing: /home/ssalguero/tiago_ws/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_pyExport-noconfig.cmake
+[17.737s] Invoked command in '/home/ssalguero/tiago_ws/build/dwb_msgs' returned '0': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/dwb_msgs

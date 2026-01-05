@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating tiago_simple_nav.egg-info
+writing tiago_simple_nav.egg-info/PKG-INFO
+writing dependency_links to tiago_simple_nav.egg-info/dependency_links.txt
+writing entry points to tiago_simple_nav.egg-info/entry_points.txt
+writing requirements to tiago_simple_nav.egg-info/requires.txt
+writing top-level names to tiago_simple_nav.egg-info/top_level.txt
+writing manifest file 'tiago_simple_nav.egg-info/SOURCES.txt'
+reading manifest file 'tiago_simple_nav.egg-info/SOURCES.txt'
+writing manifest file 'tiago_simple_nav.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages/tiago-simple-nav.egg-link (link to .)
+Installing simple_goal_controller script to /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/tiago_simple_nav
+
+Installed /home/ssalguero/tiago_ws/build/tiago_simple_nav
+running symlink_data
+creating /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/ament_index
+creating /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/ament_index/resource_index
+creating /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/ament_index/resource_index/packages
+symbolically linking /home/ssalguero/tiago_ws/build/tiago_simple_nav/resource/tiago_simple_nav -> /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/ament_index/resource_index/packages
+symbolically linking /home/ssalguero/tiago_ws/build/tiago_simple_nav/package.xml -> /home/ssalguero/tiago_ws/install/tiago_simple_nav/share/tiago_simple_nav

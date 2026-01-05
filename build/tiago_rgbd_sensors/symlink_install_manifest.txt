@@ -1,0 +1,17 @@
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/launch/rgbd.launch.py
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/launch/rgbd_sim.launch.py
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/ament_index/resource_index/package_run_dependencies/tiago_rgbd_sensors
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/ament_index/resource_index/parent_prefix_path/tiago_rgbd_sensors
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/environment/ament_prefix_path.sh
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/environment/ament_prefix_path.dsv
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/environment/path.sh
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/environment/path.dsv
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/local_setup.bash
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/local_setup.sh
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/local_setup.zsh
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/local_setup.dsv
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/package.dsv
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/ament_index/resource_index/packages/tiago_rgbd_sensors
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/cmake/tiago_rgbd_sensorsConfig.cmake
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/cmake/tiago_rgbd_sensorsConfig-version.cmake
+/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/package.xml

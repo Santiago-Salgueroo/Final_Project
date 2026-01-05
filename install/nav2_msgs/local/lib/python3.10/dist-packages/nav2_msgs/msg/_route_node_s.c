@@ -1,0 +1,1 @@
+/home/ssalguero/tiago_ws/build/nav2_msgs/rosidl_generator_py/nav2_msgs/msg/_route_node_s.c

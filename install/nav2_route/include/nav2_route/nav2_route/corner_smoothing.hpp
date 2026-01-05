@@ -1,0 +1,1 @@
+/home/ssalguero/tiago_ws/src/navigation2/nav2_route/include/nav2_route/corner_smoothing.hpp

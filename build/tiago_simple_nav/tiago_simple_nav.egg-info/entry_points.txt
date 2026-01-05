@@ -1,0 +1,4 @@
+[console_scripts]
+simple_goal_controller = tiago_simple_nav.simple_goal:main
+waypoint_controller = tiago_simple_nav.waypoint_controller:main
+

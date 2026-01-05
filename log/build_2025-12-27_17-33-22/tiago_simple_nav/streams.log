@@ -1,0 +1,25 @@
+[0.651s] Invoking command in '/home/ssalguero/tiago_ws/src/tiago_simple_nav': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_simple_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tiago_simple_nav build --build-base /home/ssalguero/tiago_ws/build/tiago_simple_nav/build install --record /home/ssalguero/tiago_ws/build/tiago_simple_nav/install.log --single-version-externally-managed install_data
+[0.840s] running egg_info
+[0.841s] writing ../../build/tiago_simple_nav/tiago_simple_nav.egg-info/PKG-INFO
+[0.841s] writing dependency_links to ../../build/tiago_simple_nav/tiago_simple_nav.egg-info/dependency_links.txt
+[0.841s] writing entry points to ../../build/tiago_simple_nav/tiago_simple_nav.egg-info/entry_points.txt
+[0.841s] writing requirements to ../../build/tiago_simple_nav/tiago_simple_nav.egg-info/requires.txt
+[0.841s] writing top-level names to ../../build/tiago_simple_nav/tiago_simple_nav.egg-info/top_level.txt
+[0.843s] reading manifest file '../../build/tiago_simple_nav/tiago_simple_nav.egg-info/SOURCES.txt'
+[0.844s] writing manifest file '../../build/tiago_simple_nav/tiago_simple_nav.egg-info/SOURCES.txt'
+[0.844s] running build
+[0.844s] running build_py
+[0.844s] copying tiago_simple_nav/waypoint_controller.py -> /home/ssalguero/tiago_ws/build/tiago_simple_nav/build/lib/tiago_simple_nav
+[0.844s] running install
+[0.844s] running install_lib
+[0.845s] copying /home/ssalguero/tiago_ws/build/tiago_simple_nav/build/lib/tiago_simple_nav/waypoint_controller.py -> /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages/tiago_simple_nav
+[0.846s] byte-compiling /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages/tiago_simple_nav/waypoint_controller.py to waypoint_controller.cpython-310.pyc
+[0.847s] running install_data
+[0.847s] running install_egg_info
+[0.850s] removing '/home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages/tiago_simple_nav-0.0.0-py3.10.egg-info' (and everything under it)
+[0.851s] Copying ../../build/tiago_simple_nav/tiago_simple_nav.egg-info to /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages/tiago_simple_nav-0.0.0-py3.10.egg-info
+[0.853s] running install_scripts
+[0.874s] Installing simple_goal_controller script to /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/tiago_simple_nav
+[0.874s] Installing waypoint_controller script to /home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/tiago_simple_nav
+[0.874s] writing list of installed files to '/home/ssalguero/tiago_ws/build/tiago_simple_nav/install.log'
+[0.927s] Invoked command in '/home/ssalguero/tiago_ws/src/tiago_simple_nav' returned '0': PYTHONPATH=/home/ssalguero/tiago_ws/build/tiago_simple_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ssalguero/tiago_ws/install/tiago_simple_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tiago_simple_nav build --build-base /home/ssalguero/tiago_ws/build/tiago_simple_nav/build install --record /home/ssalguero/tiago_ws/build/tiago_simple_nav/install.log --single-version-externally-managed install_data

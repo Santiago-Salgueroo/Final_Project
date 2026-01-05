@@ -1,0 +1,1 @@
+/home/ssalguero/tiago_ws/build/nav2_rotation_shim_controller/ament_cmake_environment_hooks/local_setup.sh

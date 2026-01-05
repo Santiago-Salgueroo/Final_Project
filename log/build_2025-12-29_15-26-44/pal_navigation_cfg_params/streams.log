@@ -1,0 +1,25 @@
+[0.660s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_navigation_cfg_params': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_navigation_cfg_params -- -j16 -l16
+[1.505s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_navigation_cfg_params' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/pal_navigation_cfg_params -- -j16 -l16
+[1.521s] Invoking command in '/home/ssalguero/tiago_ws/build/pal_navigation_cfg_params': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_navigation_cfg_params
+[2.123s] -- Install configuration: ""
+[2.123s] -- Execute custom install script
+[2.124s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/params/omni_base_nav2.yaml
+[2.124s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/params/pmb2_nav2.yaml
+[2.124s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/params/tiago_dual_nav2.yaml
+[2.124s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/params/tiago_nav2.yaml
+[2.124s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/ament_index/resource_index/package_run_dependencies/pal_navigation_cfg_params
+[2.125s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/ament_index/resource_index/parent_prefix_path/pal_navigation_cfg_params
+[2.126s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/environment/ament_prefix_path.sh
+[2.127s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/environment/ament_prefix_path.dsv
+[2.127s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/environment/path.sh
+[2.127s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/environment/path.dsv
+[2.127s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/local_setup.bash
+[2.127s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/local_setup.sh
+[2.128s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/local_setup.zsh
+[2.128s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/local_setup.dsv
+[2.129s] -- Symlinking: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/package.dsv
+[2.129s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/ament_index/resource_index/packages/pal_navigation_cfg_params
+[2.129s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/cmake/pal_navigation_cfg_paramsConfig.cmake
+[2.130s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/cmake/pal_navigation_cfg_paramsConfig-version.cmake
+[2.130s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/pal_navigation_cfg_params/share/pal_navigation_cfg_params/package.xml
+[2.311s] Invoked command in '/home/ssalguero/tiago_ws/build/pal_navigation_cfg_params' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/pal_navigation_cfg_params

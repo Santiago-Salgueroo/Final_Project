@@ -1,0 +1,10 @@
+[console_scripts]
+example_mcp_controller = tiago_actions.example_mcp:main
+gripper_client_controller = tiago_actions.gripper_client:main
+motion_client_controller = tiago_actions.motion_client:main
+moveit_action_controller = tiago_actions.moveit_action:main
+moveit_cartesian_client_controller = tiago_actions.moveit_cartesian_client:main
+moveit_pose_client_controller = tiago_actions.moveit_pose_client:main
+pick_simple_controller = tiago_actions.pick_simple:main
+place_simple_controller = tiago_actions.place_simple:main
+

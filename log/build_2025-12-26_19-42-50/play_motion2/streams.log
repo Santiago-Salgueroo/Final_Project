@@ -1,0 +1,156 @@
+[0.138s] Invoking command in '/home/ssalguero/tiago_ws/build/play_motion2': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/ssalguero/tiago_ws/src/play_motion2/play_motion2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/play_motion2
+[0.404s] -- The C compiler identification is GNU 11.4.0
+[0.982s] -- The CXX compiler identification is GNU 11.4.0
+[3.112s] -- Detecting C compiler ABI info
+[3.443s] -- Detecting C compiler ABI info - done
+[3.453s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.454s] -- Detecting C compile features
+[3.455s] -- Detecting C compile features - done
+[3.459s] -- Detecting CXX compiler ABI info
+[3.655s] -- Detecting CXX compiler ABI info - done
+[3.663s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.663s] -- Detecting CXX compile features
+[3.663s] -- Detecting CXX compile features - done
+[3.671s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[3.888s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.962s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.304s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.319s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.345s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.367s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.409s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.425s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[6.618s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[9.132s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[9.249s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[9.264s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[9.345s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[9.388s] -- Found Threads: TRUE  
+[9.478s] -- Found rclcpp_lifecycle: 16.0.16 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[9.507s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[11.552s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[11.657s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[11.657s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[13.625s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[13.652s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[13.758s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[13.991s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[14.132s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[14.509s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[14.509s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[14.509s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[14.509s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[14.532s] -- Found PythonExtra: .so  
+[14.576s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[14.857s] -- Added test 'copyright' to check source files copyright and LICENSE
+[14.861s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[14.861s] -- Configured cppcheck include dirs: /home/ssalguero/tiago_ws/src/play_motion2/play_motion2/include
+[14.862s] -- Configured cppcheck exclude dirs and/or files: 
+[14.865s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[14.865s] -- Configured cpplint exclude dirs and/or files: 
+[14.866s] -- Added test 'flake8' to check Python code syntax and style conventions
+[14.868s] -- Added test 'lint_cmake' to check CMake code style
+[14.870s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[14.876s] -- Added test 'uncrustify' to check C / C++ code style
+[14.876s] -- Configured uncrustify additional arguments: 
+[14.878s] -- Added test 'xmllint' to check XML markup files
+[14.883s] -- Configuring done
+[14.984s] -- Generating done
+[15.007s] -- Build files have been written to: /home/ssalguero/tiago_ws/build/play_motion2
+[15.031s] Invoked command in '/home/ssalguero/tiago_ws/build/play_motion2' returned '0': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/ssalguero/tiago_ws/src/play_motion2/play_motion2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ssalguero/tiago_ws/install/play_motion2
+[15.033s] Invoking command in '/home/ssalguero/tiago_ws/build/play_motion2': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/play_motion2 -- -j16 -l16
+[15.101s] [  4%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[15.101s] [  8%] [32mBuilding CXX object CMakeFiles/play_motion2_node.dir/src/play_motion2_main.cpp.o[0m
+[15.101s] [ 12%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/ssalguero/tiago_ws/build/play_motion2/include/play_motion2/passthrough_controller_parameters.hpp /home/ssalguero/tiago_ws/src/play_motion2/play_motion2/test/controllers/src/passthrough_controller_parameters.yaml `[0m
+[15.102s] [ 16%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[15.102s] [ 20%] [32mBuilding CXX object CMakeFiles/play_motion2_node.dir/src/play_motion2/play_motion2_executor.cpp.o[0m
+[15.102s] [ 24%] [32mBuilding CXX object CMakeFiles/play_motion2_node.dir/src/utils/motion_loader.cpp.o[0m
+[15.102s] [ 28%] [32mBuilding CXX object CMakeFiles/client.dir/src/play_motion2/client.cpp.o[0m
+[15.102s] [ 36%] [32mBuilding CXX object CMakeFiles/play_motion2_node.dir/src/utils/motion_planner.cpp.o[0m
+[15.102s] [ 36%] [32mBuilding CXX object CMakeFiles/play_motion2_node.dir/src/play_motion2/play_motion2_mgr.cpp.o[0m
+[15.113s] [ 36%] Built target ament_cmake_python_symlink_play_motion2
+[15.261s] [ 40%] [34m[1mCreating deprecated header file /home/ssalguero/tiago_ws/build/play_motion2/include/passthrough_controller_parameters.hpp[0m
+[15.285s] [ 40%] Built target passthrough_controller_parameters
+[15.311s] [ 44%] [32mBuilding CXX object CMakeFiles/passthrough_controller.dir/test/controllers/src/passthrough_controller.cpp.o[0m
+[15.370s] running egg_info
+[15.371s] creating play_motion2.egg-info
+[15.372s] writing play_motion2.egg-info/PKG-INFO
+[15.372s] writing dependency_links to play_motion2.egg-info/dependency_links.txt
+[15.372s] writing top-level names to play_motion2.egg-info/top_level.txt
+[15.373s] writing manifest file 'play_motion2.egg-info/SOURCES.txt'
+[15.375s] reading manifest file 'play_motion2.egg-info/SOURCES.txt'
+[15.376s] writing manifest file 'play_motion2.egg-info/SOURCES.txt'
+[15.424s] [ 44%] Built target ament_cmake_python_build_play_motion2_egg
+[15.948s] [ 48%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[15.993s] [ 48%] Built target gtest_main
+[18.074s] [ 52%] [32m[1mLinking CXX static library libgtest.a[0m
+[18.153s] [ 52%] Built target gtest
+[18.180s] [ 56%] [32mBuilding CXX object CMakeFiles/play_motion2_node_test.dir/test/play_motion2_node_test.cpp.o[0m
+[22.473s] [ 60%] [32m[1mLinking CXX shared library libclient.so[0m
+[23.906s] [ 60%] Built target client
+[23.933s] [ 68%] [32mBuilding CXX object CMakeFiles/run_motion.dir/src/run_motion.cpp.o[0m
+[23.933s] [ 68%] [32mBuilding CXX object CMakeFiles/rrbot_system.dir/test/rrbot/rrbot_system.cpp.o[0m
+[25.397s] [ 72%] [32m[1mLinking CXX shared library libpassthrough_controller.so[0m
+[25.686s] [ 76%] [32m[1mLinking CXX shared library librrbot_system.so[0m
+[26.006s] [ 76%] Built target passthrough_controller
+[26.480s] [ 76%] Built target rrbot_system
+[26.505s] [ 80%] [32mBuilding CXX object CMakeFiles/motion_loader_test.dir/test/motion_loader_test.cpp.o[0m
+[26.505s] [ 84%] [32mBuilding CXX object CMakeFiles/motion_loader_test.dir/src/utils/motion_loader.cpp.o[0m
+[26.754s] [ 88%] [32m[1mLinking CXX executable run_motion[0m
+[27.247s] [ 88%] Built target run_motion
+[30.427s] [ 92%] [32m[1mLinking CXX executable motion_loader_test[0m
+[30.907s] [ 92%] Built target motion_loader_test
+[32.735s] [ 96%] [32m[1mLinking CXX executable play_motion2_node_test[0m
+[33.632s] [ 96%] Built target play_motion2_node_test
+[36.253s] [100%] [32m[1mLinking CXX executable play_motion2_node[0m
+[37.905s] [100%] Built target play_motion2_node
+[37.941s] Invoked command in '/home/ssalguero/tiago_ws/build/play_motion2' returned '0': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/play_motion2 -- -j16 -l16
+[37.942s] Invoking command in '/home/ssalguero/tiago_ws/build/play_motion2': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/play_motion2
+[37.950s] -- Install configuration: ""
+[37.950s] -- Execute custom install script
+[37.952s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/environment/pythonpath.sh
+[37.962s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/environment/pythonpath.dsv
+[37.974s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/local/lib/python3.10/dist-packages/play_motion2-1.8.2-py3.10.egg-info/PKG-INFO
+[37.984s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/local/lib/python3.10/dist-packages/play_motion2-1.8.2-py3.10.egg-info/SOURCES.txt
+[37.994s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/local/lib/python3.10/dist-packages/play_motion2-1.8.2-py3.10.egg-info/dependency_links.txt
+[38.004s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/local/lib/python3.10/dist-packages/play_motion2-1.8.2-py3.10.egg-info/top_level.txt
+[38.017s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/local/lib/python3.10/dist-packages/play_motion2/__init__.py
+[38.028s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/test/rrbot/rrbot_system.xml
+[38.040s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/include/play_motion2/passthrough_controller_parameters.hpp
+[38.050s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/test/controllers/passthrough_controller.xml
+[38.061s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/lib/libpassthrough_controller.so
+[38.072s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/lib/play_motion2/play_motion2_node_test
+[38.083s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/include/play_motion2/play_motion2/client.hpp
+[38.094s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/include/play_motion2/play_motion2/motion_loader.hpp
+[38.104s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/include/play_motion2/play_motion2/types.hpp
+[38.114s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/environment/library_path.sh
+[38.124s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/environment/library_path.dsv
+[38.134s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/lib/libclient.so
+[38.144s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/lib/librrbot_system.so
+[38.154s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/lib/play_motion2/play_motion2_node
+[38.164s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/lib/play_motion2/run_motion
+[38.174s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/config/motion_planner_config.yaml
+[38.185s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/launch/play_motion2.launch.py
+[38.198s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/ament_index/resource_index/package_run_dependencies/play_motion2
+[38.209s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/ament_index/resource_index/parent_prefix_path/play_motion2
+[38.220s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/environment/ament_prefix_path.sh
+[38.229s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/environment/ament_prefix_path.dsv
+[38.239s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/environment/path.sh
+[38.249s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/environment/path.dsv
+[38.259s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/local_setup.bash
+[38.270s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/local_setup.sh
+[38.280s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/local_setup.zsh
+[38.290s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/local_setup.dsv
+[38.300s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/package.dsv
+[38.310s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/ament_index/resource_index/packages/play_motion2
+[38.320s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/play_motion2
+[38.330s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/ament_index/resource_index/controller_interface__pluginlib__plugin/play_motion2
+[38.342s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/cmake/ament_cmake_export_dependencies-extras.cmake
+[38.353s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/cmake/ament_cmake_export_include_directories-extras.cmake
+[38.364s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/cmake/ament_cmake_export_libraries-extras.cmake
+[38.374s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/cmake/play_motion2Config.cmake
+[38.385s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/cmake/play_motion2Config-version.cmake
+[38.397s] -- Symlinking: /home/ssalguero/tiago_ws/install/play_motion2/share/play_motion2/package.xml
+[38.436s] Listing '/home/ssalguero/tiago_ws/install/play_motion2/local/lib/python3.10/dist-packages/play_motion2'...
+[38.437s] Compiling '/home/ssalguero/tiago_ws/install/play_motion2/local/lib/python3.10/dist-packages/play_motion2/__init__.py'...
+[38.444s] Invoked command in '/home/ssalguero/tiago_ws/build/play_motion2' returned '0': CMAKE_PREFIX_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs:/home/ssalguero/tiago_ws/install/urdf_test:/home/ssalguero/tiago_ws/install/tiago_simulation:/home/ssalguero/tiago_ws/install/tiago_robot:/home/ssalguero/tiago_ws/install/tiago_navigation:/home/ssalguero/tiago_ws/install/tiago_gazebo:/home/ssalguero/tiago_ws/install/tiago_rgbd_sensors:/home/ssalguero/tiago_ws/install/tiago_moveit_config:/home/ssalguero/tiago_ws/install/tiago_laser_sensors:/home/ssalguero/tiago_ws/install/tiago_bringup:/home/ssalguero/tiago_ws/install/tiago_description:/home/ssalguero/tiago_ws/install/tiago_controller_configuration:/home/ssalguero/tiago_ws/install/tiago_2dnav:/home/ssalguero/tiago_ws/install/pmb2_robot:/home/ssalguero/tiago_ws/install/pmb2_rgbd_sensors:/home/ssalguero/tiago_ws/install/pmb2_navigation:/home/ssalguero/tiago_ws/install/pmb2_laser_sensors:/home/ssalguero/tiago_ws/install/pmb2_bringup:/home/ssalguero/tiago_ws/install/pmb2_description:/home/ssalguero/tiago_ws/install/pmb2_controller_configuration:/home/ssalguero/tiago_ws/install/pmb2_2dnav:/home/ssalguero/tiago_ws/install/play_motion2:/home/ssalguero/tiago_ws/install/pal_hey5:/home/ssalguero/tiago_ws/install/pal_hey5_description:/home/ssalguero/tiago_ws/install/pal_gripper_simulation:/home/ssalguero/tiago_ws/install/pal_gripper:/home/ssalguero/tiago_ws/install/pal_gripper_description:/home/ssalguero/tiago_ws/install/pal_urdf_utils:/home/ssalguero/tiago_ws/install/pal_robotiq_gripper:/home/ssalguero/tiago_ws/install/pal_robotiq_description:/home/ssalguero/tiago_ws/install/pal_robotiq_controller_configuration:/home/ssalguero/tiago_ws/install/pal_navigation_cfg:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_bringup:/home/ssalguero/tiago_ws/install/pal_navigation_cfg_params:/home/ssalguero/tiago_ws/install/pal_hey5_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gripper_controller_configuration:/home/ssalguero/tiago_ws/install/pal_gazebo_worlds:/home/ssalguero/tiago_ws/install/nav2_common:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_nav_client:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav_2d_msgs:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble LD_LIBRARY_PATH=/home/ssalguero/tiago_ws/install/play_motion2_msgs/lib:/home/ssalguero/tiago_ws/install/play_motion2/lib:/home/ssalguero/tiago_ws/install/nav_2d_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/play_motion2

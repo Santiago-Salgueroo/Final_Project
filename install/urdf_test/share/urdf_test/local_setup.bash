@@ -1,0 +1,1 @@
+/home/ssalguero/tiago_ws/build/urdf_test/ament_cmake_environment_hooks/local_setup.bash

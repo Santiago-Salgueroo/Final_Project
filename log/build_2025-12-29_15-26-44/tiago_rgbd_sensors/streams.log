@@ -1,0 +1,23 @@
+[0.658s] Invoking command in '/home/ssalguero/tiago_ws/build/tiago_rgbd_sensors': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/tiago_rgbd_sensors -- -j16 -l16
+[1.491s] Invoked command in '/home/ssalguero/tiago_ws/build/tiago_rgbd_sensors' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/tiago_rgbd_sensors -- -j16 -l16
+[1.505s] Invoking command in '/home/ssalguero/tiago_ws/build/tiago_rgbd_sensors': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/tiago_rgbd_sensors
+[2.126s] -- Install configuration: ""
+[2.126s] -- Execute custom install script
+[2.126s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/launch/rgbd.launch.py
+[2.127s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/launch/rgbd_sim.launch.py
+[2.127s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/ament_index/resource_index/package_run_dependencies/tiago_rgbd_sensors
+[2.128s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/ament_index/resource_index/parent_prefix_path/tiago_rgbd_sensors
+[2.128s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/environment/ament_prefix_path.sh
+[2.129s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/environment/ament_prefix_path.dsv
+[2.129s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/environment/path.sh
+[2.129s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/environment/path.dsv
+[2.130s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/local_setup.bash
+[2.130s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/local_setup.sh
+[2.130s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/local_setup.zsh
+[2.130s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/local_setup.dsv
+[2.131s] -- Symlinking: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/package.dsv
+[2.131s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/ament_index/resource_index/packages/tiago_rgbd_sensors
+[2.131s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/cmake/tiago_rgbd_sensorsConfig.cmake
+[2.131s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/cmake/tiago_rgbd_sensorsConfig-version.cmake
+[2.131s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/tiago_rgbd_sensors/share/tiago_rgbd_sensors/package.xml
+[2.274s] Invoked command in '/home/ssalguero/tiago_ws/build/tiago_rgbd_sensors' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/tiago_rgbd_sensors

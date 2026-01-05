@@ -1,0 +1,41 @@
+[0.313s] Invoking command in '/home/ssalguero/tiago_ws/build/urdf_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/urdf_test -- -j16 -l16
+[0.665s] Built target ament_cmake_python_symlink_urdf_test
+[0.705s] running egg_info
+[0.708s] writing urdf_test.egg-info/PKG-INFO
+[0.708s] writing dependency_links to urdf_test.egg-info/dependency_links.txt
+[0.709s] writing top-level names to urdf_test.egg-info/top_level.txt
+[0.712s] reading manifest file 'urdf_test.egg-info/SOURCES.txt'
+[0.713s] writing manifest file 'urdf_test.egg-info/SOURCES.txt'
+[0.782s] Built target ament_cmake_python_build_urdf_test_egg
+[1.089s] Invoked command in '/home/ssalguero/tiago_ws/build/urdf_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --build /home/ssalguero/tiago_ws/build/urdf_test -- -j16 -l16
+[1.093s] Invoking command in '/home/ssalguero/tiago_ws/build/urdf_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/urdf_test
+[1.153s] -- Install configuration: ""
+[1.154s] -- Execute custom install script
+[1.154s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/lib/urdf_test/test_urdf.py
+[1.154s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/environment/pythonpath.sh
+[1.154s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/environment/pythonpath.dsv
+[1.155s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/local/lib/python3.10/dist-packages/urdf_test-2.1.0-py3.10.egg-info/PKG-INFO
+[1.156s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/local/lib/python3.10/dist-packages/urdf_test-2.1.0-py3.10.egg-info/SOURCES.txt
+[1.156s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/local/lib/python3.10/dist-packages/urdf_test-2.1.0-py3.10.egg-info/dependency_links.txt
+[1.156s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/local/lib/python3.10/dist-packages/urdf_test-2.1.0-py3.10.egg-info/top_level.txt
+[1.157s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/local/lib/python3.10/dist-packages/urdf_test/__init__.py
+[1.157s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/local/lib/python3.10/dist-packages/urdf_test/description_test.py
+[1.157s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/local/lib/python3.10/dist-packages/urdf_test/xacro_test.py
+[1.157s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/ament_index/resource_index/package_run_dependencies/urdf_test
+[1.158s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/ament_index/resource_index/parent_prefix_path/urdf_test
+[1.158s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/environment/ament_prefix_path.sh
+[1.158s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/environment/ament_prefix_path.dsv
+[1.158s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/environment/path.sh
+[1.159s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/environment/path.dsv
+[1.159s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/local_setup.bash
+[1.159s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/local_setup.sh
+[1.159s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/local_setup.zsh
+[1.160s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/local_setup.dsv
+[1.160s] -- Symlinking: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/package.dsv
+[1.164s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/ament_index/resource_index/packages/urdf_test
+[1.164s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.165s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/cmake/urdf_testConfig.cmake
+[1.165s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/cmake/urdf_testConfig-version.cmake
+[1.166s] -- Up-to-date symlink: /home/ssalguero/tiago_ws/install/urdf_test/share/urdf_test/package.xml
+[1.228s] Listing '/home/ssalguero/tiago_ws/install/urdf_test/local/lib/python3.10/dist-packages/urdf_test'...
+[1.304s] Invoked command in '/home/ssalguero/tiago_ws/build/urdf_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ssalguero/tiago_ws/install/tiago_simple_nav:/home/ssalguero/tiago_ws/install/tiago_actions:/home/ssalguero/tiago_ws/install/play_motion2_cli:/home/ssalguero/tiago_ws/install/nav2_simple_commander:/home/ssalguero/tiago_ws/install/launch_pal:/opt/ros/humble /usr/bin/cmake --install /home/ssalguero/tiago_ws/build/urdf_test
